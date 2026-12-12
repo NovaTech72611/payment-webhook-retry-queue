@@ -1,0 +1,19 @@
+# payment-webhook-retry-queue
+
+> Deliver typed payment webhooks from a durable queue with risk holds and audit-ready outcomes.
+
+## What this repository proves
+
+User outcome: A compact queue-to-webhook worker with explicit risk holds, acknowledgment timing, and typed errors.
+Use case: payment-webhook-retries
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.queue.publish`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
